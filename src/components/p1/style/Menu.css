@@ -1,0 +1,20 @@
+.menu-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-card h1 {
+  margin-bottom: 8px;
+}
+
+.menu-card p {
+  margin-bottom: 8px;
+}
